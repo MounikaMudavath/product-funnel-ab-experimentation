@@ -1,0 +1,3 @@
+version,user_count,traffic_split_pct,avg_game_rounds,day1_retention_pct,day7_retention_pct
+gate_30,44459,49.3,48.56,44.46,19.36
+gate_40,45730,50.7,48.75,43.78,18.41

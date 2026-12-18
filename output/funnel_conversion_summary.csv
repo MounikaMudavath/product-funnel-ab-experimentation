@@ -1,0 +1,9 @@
+device,channel,view_sessions,cart_sessions,purchase_sessions,view_to_cart_pct,cart_to_purchase_pct,cart_dropoff_pct,overall_conversion_pct
+Mobile,Organic Search,22704,3625,1235,15.97,34.07,65.93,5.44
+Mobile,Paid Social,15434,2465,845,15.97,34.28,65.72,5.47
+Desktop,Organic Search,12762,2643,1189,20.71,44.99,55.01,9.32
+Mobile,Direct,10860,1656,568,15.25,34.3,65.7,5.23
+Desktop,Paid Social,8557,1823,829,21.3,45.47,54.53,9.69
+Desktop,Direct,6145,1287,558,20.94,43.36,56.64,9.08
+Mobile,Email,5423,858,299,15.82,34.85,65.15,5.51
+Desktop,Email,3115,658,268,21.12,40.73,59.27,8.6

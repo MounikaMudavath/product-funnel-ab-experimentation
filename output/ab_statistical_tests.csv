@@ -1,0 +1,2 @@
+total_users,gate_30_users,gate_40_users,srm_chi2,r1_gate_30_pct,r1_gate_40_pct,r7_gate_30_pct,r7_gate_40_pct,r7_lift_pp,z_stat,p_value,ci_95_low_pp,ci_95_high_pp
+90189,44459,45730,17.912,44.46,43.78,19.36,18.41,0.95,3.642,0.00027,0.42,1.47
